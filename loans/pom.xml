@@ -104,7 +104,7 @@
                 <artifactId>spring-boot-maven-plugin</artifactId>
                 <configuration>
                     <image>
-                        <name>namdc/${project.artifactId}:p1</name>
+                        <name>cunam2k2/micro-ezybank-${project.artifactId}:p1</name>
                     </image>
                     <excludes>
                         <exclude>

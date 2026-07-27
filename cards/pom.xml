@@ -154,7 +154,7 @@
                 <version>3.5.2</version>
                 <configuration>
                     <to>
-                        <image>namdc/${project.artifactId}:p1</image>
+                        <image>cunam2k2/micro-ezybank-${project.artifactId}:p1</image>
                     </to>
                 </configuration>
             </plugin>
